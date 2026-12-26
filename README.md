@@ -2,6 +2,8 @@
 
 Built for the Vibeathon E2E 2026 brief. Customers report problems, the helpdesk assigns technicians, technicians log and resolve the work, customers rate it, and managers see the whole picture.
 
+**Live site:** https://servicedesk-zxlj.onrender.com (free hosting, so the first load can take about a minute)
+
 ![Manager dashboard](docs/screenshots/03-manager-dashboard.png)
 
 ## Run it locally
